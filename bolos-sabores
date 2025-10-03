@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Bolos & Sabores - versão inicial"
+git branch -M main
+git remote add origin https://github.com/SEU-USUARIO/bolos-sabores.git
+git push -u origin main
